@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="train-ticketing">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/train-ticketing.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
